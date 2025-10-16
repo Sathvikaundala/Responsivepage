@@ -1,0 +1,46 @@
+/* General styling */
+.app {
+  text-align: center;
+  margin-top: 30px;
+  font-family: Arial, sans-serif;
+  color: #333;
+}
+
+/* Container styling */
+.student-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+  margin: 20px auto;
+  padding: 15px;
+  border: 2px solid #ccc;
+  border-radius: 10px;
+  width: fit-content;
+  background-color: #f9f9f9;
+}
+
+/* Horizontal layout for desktop */
+.student-container.horizontal {
+  flex-direction: row;
+}
+
+/* Vertical layout for mobile */
+.student-container.vertical {
+  flex-direction: column;
+}
+
+/* Each info block */
+.student-item {
+  padding: 10px 15px;
+  background-color: #fff;
+  border-radius: 8px;
+  box-shadow: 0 0 5px rgba(0,0,0,0.1);
+}
+
+/* Responsive styling with CSS media query */
+@media (max-width: 768px) {
+  .student-container {
+    flex-direction: column;
+  }
+}
